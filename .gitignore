@@ -1,11 +1,1 @@
-# Python Cache-Dateien
-__pycache__/
-*.pyc
 
-# Generierte Mediendateien
-*.mp3
-*.wav
-
-# Virtuelle Umgebung (falls du eine nutzt, z.B. "venv")
-venv/
-.venv/
